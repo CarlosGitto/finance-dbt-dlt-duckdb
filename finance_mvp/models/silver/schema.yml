@@ -1,0 +1,9 @@
+models:
+  - name: s_transactions
+    description: Cleaned and normalized financial transactions
+    columns:
+      - name: transaction_id
+        description: Unique transaction identifier
+        tests:
+          - not_null
+          - unique

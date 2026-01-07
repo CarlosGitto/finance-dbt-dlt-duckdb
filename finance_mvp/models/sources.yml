@@ -1,0 +1,8 @@
+sources:
+  - name: finance
+    schema: bronze
+    tables:
+      - name: transactions
+        description: Raw transactions ingested via dlt
+      - name: fx_rates
+        description: Raw FX rates ingested via dlt

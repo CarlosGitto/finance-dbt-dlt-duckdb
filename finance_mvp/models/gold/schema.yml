@@ -1,0 +1,8 @@
+models:
+  - name: g_daily_volume_usd
+    description: Daily aggregated transaction volume in USD
+    columns:
+      - name: date
+        description: Transaction date
+      - name: total_usd_volume
+        description: Total transaction volume in USD
